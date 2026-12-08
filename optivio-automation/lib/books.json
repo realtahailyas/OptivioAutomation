@@ -1,5 +1,51 @@
 [
   {
+    "slug": "word-search-kids-8-10",
+    "name": "Word Search for Kids Ages 8-10",
+    "title": "Word Search for Kids Ages 8-10",
+    "subtitle": "100 Fun Puzzles About Animals, Space, Science, Sports and More — With Fun Facts, 4 Levels and Answers",
+    "hook": "Ready to hunt for words?",
+    "highlights": [
+      "100 word search puzzles in 100 kid-friendly themes",
+      "4 levels that grow with your child",
+      "A fun fact on every page about nature, space, science and the world",
+      "Puzzle tracker to color in after every puzzle, and a Word Search Champion certificate"
+    ],
+    "price": "$9.99",
+    "audience": "kids",
+    "badge": "Ages 8-10",
+    "asin": "B0HT97YYNW",
+    "amazon": "https://www.amazon.com/dp/B0HT97YYNW",
+    "sample": "https://drive.google.com/file/d/1dMws0iC1dKaeRnPiWMm1ms0G5XYxvGUW/view",
+    "cover": "/books/word-search-kids-8-10.webp",
+    "coverWidth": 600,
+    "coverHeight": 777,
+    "live": "2026-12-09"
+  },
+  {
+    "slug": "brain-games-seniors",
+    "name": "Large Print Brain Games for Seniors",
+    "title": "Large Print Brain Games for Seniors",
+    "subtitle": "120 Puzzle Pages of Word Searches, Sudoku, Cryptograms, Logic Grids, Mazes and More — 10 Fun Workouts with Full Solutions",
+    "hook": "A friendly puzzle workout for a busy, happy mind!",
+    "highlights": [
+      "Word fun",
+      "Number fun",
+      "Thinking puzzles",
+      "Mazes"
+    ],
+    "price": "$12.99",
+    "audience": "seniors",
+    "badge": "Large print",
+    "asin": "B0HT94YV67",
+    "amazon": "https://www.amazon.com/dp/B0HT94YV67",
+    "sample": "https://drive.google.com/file/d/1YcUp1bXe0OjKVha-jAq73b6jrFg4Ult3/view",
+    "cover": "/books/brain-games-seniors.webp",
+    "coverWidth": 600,
+    "coverHeight": 777,
+    "live": "2026-12-09"
+  },
+  {
     "slug": "logic-puzzles-kids-8-12",
     "name": "Logic Puzzles for Kids 8-12",
     "title": "Logic Puzzles for Kids Ages 8-12",
