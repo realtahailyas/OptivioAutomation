@@ -46,6 +46,52 @@
     "live": "2026-12-09"
   },
   {
+    "slug": "activity-book-kids-8-12",
+    "name": "Activity Book for Kids Ages 8-12: Adventure Journal",
+    "title": "Activity Book for Kids Ages 8-12",
+    "subtitle": "Adventure Journal with 100+ Activities: How to Draw, Dot to Dot, Mazes, Science Experiments, Secret Codes, Quizzes, Word Search and Fun Writing Prompts",
+    "hook": "Your next big adventure starts right here, on paper!",
+    "highlights": [
+      "Create",
+      "Explore",
+      "Quiz time",
+      "Solve"
+    ],
+    "price": "$9.99",
+    "audience": "kids",
+    "badge": "Ages 8-12",
+    "asin": "B0HV9PKH32",
+    "amazon": "https://www.amazon.com/dp/B0HV9PKH32",
+    "sample": "https://drive.google.com/file/d/1NY_n0sLW5hqh16j9W6KV0-AVdUdGkLzL/view",
+    "cover": "/books/activity-book-kids-8-12.webp",
+    "coverWidth": 600,
+    "coverHeight": 776,
+    "live": "2026-12-09"
+  },
+  {
+    "slug": "easy-crossword-seniors-vol2",
+    "name": "Easy Large Print Crossword Puzzles for Seniors: Volume 2",
+    "title": "Easy Large Print Crossword Puzzles for Seniors",
+    "subtitle": "Volume 2: 80 More Relaxing Crosswords for Adults with Big Squares, Easy Everyday Clues and Full Solutions",
+    "hook": "More tea, more crosswords: 80 brand-new easy puzzles with big squares.",
+    "highlights": [
+      "80 brand-new easy crossword puzzles using common words about home, garden, food, nature, travel and daily life",
+      "Big 11 x 11 grids printed across a full page, with large clue numbers",
+      "Large print clues on the facing page, so you never have to squint or flip back and forth",
+      "The letter count after every clue, a gentle helping hand"
+    ],
+    "price": "$12.99",
+    "audience": "seniors",
+    "badge": "Large print",
+    "asin": "B0HVB7MZ3G",
+    "amazon": "https://www.amazon.com/dp/B0HVB7MZ3G",
+    "sample": "https://drive.google.com/file/d/1PKdtOW4xpOzB9IuQf_OSkJqZDVlz1gts/view",
+    "cover": "/books/easy-crossword-seniors-vol2.webp",
+    "coverWidth": 600,
+    "coverHeight": 777,
+    "live": "2026-12-09"
+  },
+  {
     "slug": "logic-puzzles-kids-8-12",
     "name": "Logic Puzzles for Kids 8-12",
     "title": "Logic Puzzles for Kids Ages 8-12",
