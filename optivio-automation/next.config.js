@@ -19,9 +19,23 @@ const nextConfig = {
       destination: 'https://play.google.com/store/apps/details?id=com.dareclock&referrer=utm_source%3Dyoutube%26utm_medium%3Dchannel',
       permanent: false,
     },
+    // Instagram's bio and YouTube's channel share /dareclock, so the source comes from the visitor:
+    // Instagram's in-app browser names itself in the User-Agent, YouTube links pass through youtube.com.
     {
       source: '/dareclock',
+      has: [{ type: 'header', key: 'user-agent', value: '.*Instagram.*' }],
       destination: 'https://play.google.com/store/apps/details?id=com.dareclock&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio',
+      permanent: false,
+    },
+    {
+      source: '/dareclock',
+      has: [{ type: 'header', key: 'referer', value: '.*youtube\\.com.*' }],
+      destination: 'https://play.google.com/store/apps/details?id=com.dareclock&referrer=utm_source%3Dyoutube%26utm_medium%3Dchannel',
+      permanent: false,
+    },
+    {
+      source: '/dareclock',
+      destination: 'https://play.google.com/store/apps/details?id=com.dareclock&referrer=utm_source%3Dlink%26utm_medium%3Dbio',
       permanent: false,
     },
   ],
