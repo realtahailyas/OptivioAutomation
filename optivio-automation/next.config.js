@@ -15,12 +15,13 @@ const nextConfig = {
     // DareClock install links: Play hands `referrer` to the app, so the admin dashboard shows the source.
     {
       source: '/dareclock',
-      destination: 'https://play.google.com/store/apps/details?id=com.dareclock&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio',
+      has: [{ type: 'query', key: 's', value: 'yt' }],
+      destination: 'https://play.google.com/store/apps/details?id=com.dareclock&referrer=utm_source%3Dyoutube%26utm_medium%3Dchannel',
       permanent: false,
     },
     {
-      source: '/dareclock/yt',
-      destination: 'https://play.google.com/store/apps/details?id=com.dareclock&referrer=utm_source%3Dyoutube%26utm_medium%3Dchannel',
+      source: '/dareclock',
+      destination: 'https://play.google.com/store/apps/details?id=com.dareclock&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio',
       permanent: false,
     },
   ],
