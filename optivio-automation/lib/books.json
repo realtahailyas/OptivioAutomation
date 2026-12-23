@@ -1,5 +1,51 @@
 [
   {
+    "slug": "detective-puzzles-kids-vol3",
+    "name": "Detective Puzzle Book for Kids: Volume 3",
+    "title": "Detective Puzzle Book for Kids Ages 8-12",
+    "subtitle": "Volume 3: 40 Brand-New Mystery Cases to Solve with Logic Grids, Secret Codes and Suspect Line-Ups",
+    "hook": "A megaphone vanishes. A clock runs backwards. A wind-up duck waddles away! Can YOU crack the case?",
+    "highlights": [
+      "32 new logic-grid mystery cases in 3 levels",
+      "8 suspect line-ups",
+      "10 secret code labs with new messages",
+      "4 chase mazes for a quick brain break"
+    ],
+    "price": "$10.99",
+    "audience": "kids",
+    "badge": "Ages 8-12",
+    "asin": "B0HX9S1NQ2",
+    "amazon": "https://www.amazon.com/dp/B0HX9S1NQ2",
+    "sample": "https://drive.google.com/file/d/1kxGOmE-_WBrrbjpgsfyRsPonUB7gU5qH/view",
+    "cover": "/books/detective-puzzles-kids-vol3.webp",
+    "coverWidth": 600,
+    "coverHeight": 776,
+    "live": "2026-12-22"
+  },
+  {
+    "slug": "jumbo-word-search-seniors-vol2",
+    "name": "Extra Large Print Easy Word Search: Volume 2",
+    "title": "Extra Large Print Easy Word Search for Seniors: Volume 2",
+    "subtitle": "100 All-New Jumbo Puzzles with Big Letters, Short Familiar Words and Full Solutions",
+    "hook": "Big letters. Short words. 100 brand-new happy, relaxing puzzles!",
+    "highlights": [
+      "100 all-new friendly themes",
+      "Extra large letters (about 35 pt) in small 11 x 11 grids",
+      "Only 10 short words per puzzle, all easy, everyday words",
+      "Forward-only words"
+    ],
+    "price": "$12.99",
+    "audience": "seniors",
+    "badge": "Extra large print",
+    "asin": "B0HX6JSFWB",
+    "amazon": "https://www.amazon.com/dp/B0HX6JSFWB",
+    "sample": "https://drive.google.com/file/d/1I9A3hpW8d97KX9ujm6P31f7J6mvkUm45/view",
+    "cover": "/books/jumbo-word-search-seniors-vol2.webp",
+    "coverWidth": 600,
+    "coverHeight": 777,
+    "live": "2026-12-22"
+  },
+  {
     "slug": "would-you-rather-kids-vol2",
     "name": "Would You Rather Book for Kids: Volume 2",
     "title": "Would You Rather Book for Kids: Volume 2",
