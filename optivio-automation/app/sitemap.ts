@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry('/terms', 0.3, 'yearly'),
     entry('/gdpr', 0.3, 'yearly'),
     entry('/optivia-privacy', 0.3, 'yearly'),
+    entry('/safe-and-sound/privacy', 0.3, 'yearly'),
     entry('/games/brick-breaker-power-rush/privacy', 0.3, 'yearly'),
     entry('/games/brick-breaker-power-rush/data-deletion', 0.3, 'yearly'),
   ]
