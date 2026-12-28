@@ -17,7 +17,7 @@ export default function CrateSortDataDeletionPage() {
         <div className="border-b border-slate-700 pb-6">
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-cyan-300">Optivio Automation · Games</p>
           <h1 className="font-sora text-3xl font-bold text-white sm:text-4xl">Crate Sort Data Deletion</h1>
-          <p className="mt-3 text-sm text-slate-400">Effective 28 December 2026 · Android package: com.tahailyas.cratesort</p>
+          <p className="mt-3 text-sm text-slate-400">Effective 28 December 2026 · Android package: com.optivioautomation.cratesort</p>
         </div>
 
         <section>
