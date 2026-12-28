@@ -34,5 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry('/safe-and-sound/privacy', 0.3, 'yearly'),
     entry('/games/brick-breaker-power-rush/privacy', 0.3, 'yearly'),
     entry('/games/brick-breaker-power-rush/data-deletion', 0.3, 'yearly'),
+    entry('/games/crate-sort/privacy', 0.3, 'yearly'),
+    entry('/games/crate-sort/data-deletion', 0.3, 'yearly'),
   ]
 }
