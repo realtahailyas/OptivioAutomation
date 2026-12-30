@@ -17,7 +17,7 @@ export default function CaptainCratePrivacyPage() {
         <div className="border-b border-slate-700 pb-6">
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-cyan-300">Optivio Automation · Games</p>
           <h1 className="font-sora text-3xl font-bold text-white sm:text-4xl">Captain Crate Privacy Policy</h1>
-          <p className="mt-3 text-sm text-slate-400">Effective 28 December 2026 · Android package: com.optivioautomation.captaincrate</p>
+          <p className="mt-3 text-sm text-slate-400">Effective 30 December 2026 · Android package: com.optivioautomation.captaincrate</p>
         </div>
 
         <section>
@@ -27,7 +27,12 @@ export default function CaptainCratePrivacyPage() {
 
         <section>
           <h2 className="mb-2 font-sora text-xl font-semibold text-white">Game data on your device</h2>
-          <p>The game works offline and has no account and no sign-in. It never asks for your name, email address, phone number, contacts, photos or precise location. Your level progress, stars, coins, hint credits, harbour buildings, daily orders and gifts, streaks, settings and a random identifier made by the game are saved on your device.</p>
+          <p>The game works offline and has no account of its own. It never asks for your name, email address, phone number, contacts, photos or precise location. Your level progress, stars, coins, hint credits, harbour buildings, daily orders and gifts, streaks, settings and a random identifier made by the game are saved on your device.</p>
+        </section>
+
+        <section>
+          <h2 className="mb-2 font-sora text-xl font-semibold text-white">Saving with Google Play Games</h2>
+          <p>If you use Google Play Games, Google may sign you in when the game starts, or you can sign in from Settings. The game then keeps a copy of your progress in your own Google Play Games account, so that it comes back on a new phone or after a reinstall. Google stores that copy; we do not receive it, and the game does not read or send us your Play Games name or player ID. You can manage or delete it in your Google Play Games settings. The game works the same without it.</p>
         </section>
 
         <section>
@@ -43,12 +48,14 @@ export default function CaptainCratePrivacyPage() {
 
         <section>
           <h2 className="mb-2 font-sora text-xl font-semibold text-white">Analytics and sharing</h2>
-          <p>This version of the game does not send gameplay analytics to us. When you tap Share, Android&apos;s share sheet opens with a short text about your result, and it goes only to the app or person you choose. We do not sell your data.</p>
+          <p>From version 5 on, the game counts how it is played, so that we can find levels that are too hard and see whether the game pays for itself. It sends events such as opening the game, starting, winning or losing a level, using a hint, seeing an ad and what that ad is estimated to earn, and buying a product and its price. Each event carries the level, moves and time, your coins and hints, the language and type of your device, the version of the game, and the random identifier made by the game. The country is worked out from your IP address. We cannot see your name, email address or Google account.</p>
+          <p className="mt-3">These events are processed for us by PostHog on servers in the United States. They are kept for up to two years, are not sold, and are not used to show you ads.</p>
+          <p className="mt-3">When you tap Share, Android&apos;s share sheet opens with a short text about your result, and it goes only to the app or person you choose. We do not sell your data.</p>
         </section>
 
         <section>
           <h2 className="mb-2 font-sora text-xl font-semibold text-white">Retention, deletion and your choices</h2>
-          <p>Local game data stays on your device until you clear the app&apos;s storage or uninstall it, subject to your Android backup settings. Google and RevenueCat keep the data they receive under their own policies. For the steps and a contact route, see our <Link className="text-cyan-300 underline" href={`${gamePath}/data-deletion`}>game data deletion page</Link>. You can email us about access, correction or deletion requests; we will review requests under applicable law.</p>
+          <p>Local game data stays on your device until you clear the app&apos;s storage or uninstall it, subject to your Android backup settings. Clearing the storage also gives the game a new random identifier, so earlier analytics events are no longer connected to your device. Google and RevenueCat keep the data they receive under their own policies. For the steps and a contact route, see our <Link className="text-cyan-300 underline" href={`${gamePath}/data-deletion`}>game data deletion page</Link>. You can email us about access, correction or deletion requests; we will review requests under applicable law.</p>
         </section>
 
         <section>
