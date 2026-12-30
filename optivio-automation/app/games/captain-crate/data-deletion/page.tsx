@@ -33,12 +33,12 @@ export default function CaptainCrateDataDeletionPage() {
 
         <section>
           <h2 className="mb-2 font-sora text-xl font-semibold text-white">Purchase records</h2>
-          <p>Purchases are recorded by Google Play and managed in your Google account. RevenueCat keeps a purchase record under a random identifier so that purchases can be restored. To ask us to delete that record, email us with the Google Play order number.</p>
+          <p>Purchases are recorded by Google Play and managed in your Google account. RevenueCat keeps a purchase record under the player identifier so that purchases can be restored. To ask us to delete that record, email us with the Google Play order number.</p>
         </section>
 
         <section>
           <h2 className="mb-2 font-sora text-xl font-semibold text-white">Analytics data</h2>
-          <p>Events about how the game is played are stored by PostHog under a random identifier for up to two years. Clearing the game&apos;s storage ends the connection between those events and your device. To ask us to delete them, email us with the country and the day and time you last played, so that we can find them.</p>
+          <p>Events about how the game is played are stored by PostHog under a player identifier for up to two years. It is a code made by the game, not your name or account. To ask us to delete them, email us with the country and the day and time you last played, so that we can find them.</p>
         </section>
 
         <section>
