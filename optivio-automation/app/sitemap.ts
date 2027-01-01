@@ -36,6 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry('/games/brick-breaker-power-rush/data-deletion', 0.3, 'yearly'),
     entry('/games/crate-sort/privacy', 0.3, 'yearly'),
     entry('/games/captain-crate/privacy', 0.3, 'yearly'),
+    entry('/games/downhill-escape/privacy', 0.3, 'yearly'),
     entry('/games/crate-sort/data-deletion', 0.3, 'yearly'),
     entry('/games/captain-crate/data-deletion', 0.3, 'yearly'),
   ]
